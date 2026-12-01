@@ -1,4 +1,4 @@
 # Úkoly
 
 - [x] Nastavit si vlastní denní rutinu
-- [ ] Sbalit se na cestu (do 2026-12-02)
+- [x] Sbalit se na cestu (do 2026-12-02)
